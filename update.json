@@ -1,15 +1,17 @@
 {
-  "version": "0.2.20",
-  "versionCode": 593,
-  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.20-vc593.apk",
-  "size": 17787216,
-  "sha256": "b67e24061e327402f1a7c17e9efef70e7a665323dd9541e74820fcc2e0e8f1c2",
-  "publishedAt": "2026-12-11T12:52:37.420Z",
+  "version": "0.2.21",
+  "versionCode": 594,
+  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.21-vc594.apk",
+  "size": 17787428,
+  "sha256": "058c4fb47ab2126b1edda73ffa9424374ac0b39b2be04dd66fe3e9696da08857",
+  "publishedAt": "2026-12-11T13:14:07.522Z",
   "notes": [
-    "五套风格融合：纸/衬线/赤陶/磨砂/余烬统一到 tokens",
-    "全局 Q 弹按压与弹层过冲动画",
-    "深浅模式文字对比度修复（去投影、去渐变字、去透明度）",
-    "开屏改赤陶按钮，旧 J 启动图彻底移除",
-    "修复 release 包构建（残留 splash 资源）"
+    "应用内更新改多连接分段下载（4 条连接并行，支持镜像回退），速度大幅提升",
+    "深色模式选中胶囊改灰底墨字，不再白底白字",
+    "深色分组标题去掉 42% 透明度",
+    "开关、分段控件的深色轨道提亮"
+  ],
+  "mirrors": [
+    "https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.21/Joke-0.2.21-vc594.apk"
   ]
 }
