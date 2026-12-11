@@ -1,19 +1,20 @@
 {
-  "version": "0.2.22",
-  "versionCode": 595,
-  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.22-vc595.apk",
-  "size": 17787540,
-  "sha256": "873a87b33df67407cb85b21aa3b0434a3ba70a4f938024741aabdbedeffc0ccd",
-  "publishedAt": "2026-12-11T13:24:30.750Z",
+  "version": "0.2.23",
+  "versionCode": 596,
+  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.23-vc596.apk",
+  "size": 17756106,
+  "sha256": "60fa5523f9dc7b2c0a74d38b00bcc556227211dd8f3a505c5a8f8866891c91c5",
+  "publishedAt": "2026-12-11T14:40:00.000Z",
   "notes": [
-    "应用内更新：4 路分段并行下载，按实测速度自动挑最快的源",
-    "加入 GitHub 加速镜像兜底，主站慢时自动切换",
-    "下载后按清单 SHA-256 校验，包不对不交给安装器",
-    "深色模式：选中胶囊改灰底墨字，不再白底白字",
-    "深色模式：分组标题去掉 42% 透明度，开关轨道提亮"
+    "设置瘦身：按清单删掉速记簿悬浮标签、性能检测、静态模式、主页动态背景、帧率限制",
+    "删掉自动 AI 分词、启动自动播放、标题栏控制按钮、手机适配、原生播放舞台、分析模型",
+    "删掉思索教程提示、快捷命令、自定义快捷键、海报墙滑动开关",
+    "删掉 ColorOS 锁屏歌词、网易云上报播放记录、媒体缓存、缓存详情、备份与导入",
+    "删掉开发者页的运行日志与控制台面板；帮助页整体移除",
+    "QQ 交流群搬到「关于」里，可直接复制群号"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.22/Joke-0.2.22-vc595.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.22/Joke-0.2.22-vc595.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.23/Joke-0.2.23-vc596.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.23/Joke-0.2.23-vc596.apk"
   ]
 }
