@@ -1,14 +1,15 @@
 {
-  "version": "0.2.19",
-  "versionCode": 592,
-  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.19-vc592.apk",
-  "size": 17867148,
-  "sha256": "281bb091dbc71b37f269b89dcbd2150c51b18ebfe57d8286bb598b44b7214e8b",
-  "publishedAt": "2026-12-11T11:46:11.969Z",
+  "version": "0.2.20",
+  "versionCode": 593,
+  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.20-vc593.apk",
+  "size": 17787216,
+  "sha256": "b67e24061e327402f1a7c17e9efef70e7a665323dd9541e74820fcc2e0e8f1c2",
+  "publishedAt": "2026-12-11T12:52:37.420Z",
   "notes": [
-    "关于页重做：版本号做成大号 Hero，去掉重复的信息行",
-    "版本更新行改成卡片式，进度与说明更清楚",
-    "设置行距与字号统一到 Native 规范",
-    "应用内更新沿用 0.2.18 的原生安装流程"
+    "五套风格融合：纸/衬线/赤陶/磨砂/余烬统一到 tokens",
+    "全局 Q 弹按压与弹层过冲动画",
+    "深浅模式文字对比度修复（去投影、去渐变字、去透明度）",
+    "开屏改赤陶按钮，旧 J 启动图彻底移除",
+    "修复 release 包构建（残留 splash 资源）"
   ]
 }
