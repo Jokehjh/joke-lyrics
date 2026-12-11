@@ -1,13 +1,14 @@
 {
-  "version": "0.2.16",
-  "versionCode": 589,
-  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.16-vc589.apk",
-  "size": 17867197,
-  "sha256": "05033b2b699c9dbf2cc1e55e47874a28720f50425e939d64b7af1c6a3b4c2e34",
-  "publishedAt": "2026-12-11T08:52:24.026Z",
+  "version": "0.2.17",
+  "versionCode": 590,
+  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.17-vc590.apk",
+  "size": 17866312,
+  "sha256": "e56b7136e8865bbfbb236433eb63bff168fb2e03dc7d9f520b7527aa255edc92",
+  "publishedAt": "2026-12-11T09:27:02.200Z",
   "notes": [
-    "修复下载到 100% 后偶发不拉起系统安装器的问题",
-    "下载完成后自动校验安装包并进入安装流程；若系统要求安装权限，会引导到权限设置",
-    "保留 Native 视觉改造、开屏页和全部原有功能"
+    "关于页应用内更新通道：检查更新后直接下载并调起安装",
+    "开屏页只在首次安装与每次更新后出现，图标弹入、波纹铺满",
+    "全站弹性回弹：按钮、开关、标签、卡片都有 Q 弹反馈",
+    "全新 Native 视觉：暖白画布、玻璃面板、单一琥珀点缀，覆盖首页、设置、关于与引导弹窗"
   ]
 }
