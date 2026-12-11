@@ -1,0 +1,14 @@
+{
+  "version": "0.2.13",
+  "versionCode": 586,
+  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.13-vc586.apk",
+  "size": 17866292,
+  "sha256": "c488bcacf179998ae2b21c8c79ca976269ad6ea0da2716f5c9721c19fc4d6f35",
+  "publishedAt": "2026-12-11T05:17:23.095Z",
+  "notes": [
+    "修复模组市场：带 main 入口的模组不再被拒绝",
+    "模组安装按钮不再显示英文错误码",
+    "关于页新增应用内更新，可直接下载安装新版",
+    "全站按钮加入弹性按压反馈"
+  ]
+}
