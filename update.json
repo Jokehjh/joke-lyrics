@@ -1,14 +1,13 @@
 {
-  "version": "0.2.15",
-  "versionCode": 588,
-  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.15-vc588.apk",
-  "size": 17868108,
-  "sha256": "f14044110fa8120805ac0b7e8bf4a9fe16b6a574304a1ffff6abcd5061e285c8",
-  "publishedAt": "2026-12-11T08:26:57.745Z",
+  "version": "0.2.16",
+  "versionCode": 589,
+  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.16-vc589.apk",
+  "size": 17867197,
+  "sha256": "05033b2b699c9dbf2cc1e55e47874a28720f50425e939d64b7af1c6a3b4c2e34",
+  "publishedAt": "2026-12-11T08:52:24.026Z",
   "notes": [
-    "接入 Stringers Native 视觉语言：统一暖白/深色玻璃面板、琥珀强调色、圆角、间距与字体",
-    "重构首页、搜索、歌曲列表、播放胶囊、播放面板和设置页的视觉层级",
-    "新增开屏页：图标弹入、文字淡入和紫色波纹过渡，覆盖安装后首次打开展示",
-    "仅调整界面样式与启动动画，播放、音源、下载、歌词、数据库和原生桥接逻辑保持不变"
+    "修复下载到 100% 后偶发不拉起系统安装器的问题",
+    "下载完成后自动校验安装包并进入安装流程；若系统要求安装权限，会引导到权限设置",
+    "保留 Native 视觉改造、开屏页和全部原有功能"
   ]
 }
