@@ -1,14 +1,14 @@
 {
-  "version": "0.2.18",
-  "versionCode": 591,
-  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.18-vc591.apk",
-  "size": 17866888,
-  "sha256": "63780526faa72746975326dceb6ab7644cb5cc89483a9b3135bb80b64c112658",
-  "publishedAt": "2026-12-11T11:29:24.907Z",
+  "version": "0.2.19",
+  "versionCode": 592,
+  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.19-vc592.apk",
+  "size": 17867148,
+  "sha256": "281bb091dbc71b37f269b89dcbd2150c51b18ebfe57d8286bb598b44b7214e8b",
+  "publishedAt": "2026-12-11T11:46:11.969Z",
   "notes": [
-    "修复应用内更新：下载到 100% 后不再卡住，改为原生校验 APK 并直接调起系统安装器",
-    "下载改为应用自带实现：断点可重试、进度更准、错误会说明原因",
-    "首页缝条改为悬浮玻璃胶囊，去掉右侧橙色漏光",
-    "空状态与面板补齐 Native 玻璃质感，设置文字放大到 15.5px"
+    "关于页重做：版本号做成大号 Hero，去掉重复的信息行",
+    "版本更新行改成卡片式，进度与说明更清楚",
+    "设置行距与字号统一到 Native 规范",
+    "应用内更新沿用 0.2.18 的原生安装流程"
   ]
 }
