@@ -1,17 +1,19 @@
 {
-  "version": "0.2.21",
-  "versionCode": 594,
-  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.21-vc594.apk",
-  "size": 17787428,
-  "sha256": "058c4fb47ab2126b1edda73ffa9424374ac0b39b2be04dd66fe3e9696da08857",
-  "publishedAt": "2026-12-11T13:14:07.522Z",
+  "version": "0.2.22",
+  "versionCode": 595,
+  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.22-vc595.apk",
+  "size": 17787540,
+  "sha256": "873a87b33df67407cb85b21aa3b0434a3ba70a4f938024741aabdbedeffc0ccd",
+  "publishedAt": "2026-12-11T13:24:30.750Z",
   "notes": [
-    "应用内更新改多连接分段下载（4 条连接并行，支持镜像回退），速度大幅提升",
-    "深色模式选中胶囊改灰底墨字，不再白底白字",
-    "深色分组标题去掉 42% 透明度",
-    "开关、分段控件的深色轨道提亮"
+    "应用内更新：4 路分段并行下载，按实测速度自动挑最快的源",
+    "加入 GitHub 加速镜像兜底，主站慢时自动切换",
+    "下载后按清单 SHA-256 校验，包不对不交给安装器",
+    "深色模式：选中胶囊改灰底墨字，不再白底白字",
+    "深色模式：分组标题去掉 42% 透明度，开关轨道提亮"
   ],
   "mirrors": [
-    "https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.21/Joke-0.2.21-vc594.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.22/Joke-0.2.22-vc595.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.22/Joke-0.2.22-vc595.apk"
   ]
 }
