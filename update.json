@@ -1,18 +1,17 @@
 {
-  "version": "0.3.13",
-  "versionCode": 616,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.13-vc616.apk",
-  "size": 19009748,
-  "sha256": "f61d78f305f6100700eed4daaf685aa922c50fe06f88b3ee65b292816bfd077b",
-  "publishedAt": "2026-12-12T12:31:23Z",
+  "version": "0.3.14",
+  "versionCode": 617,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.14-vc617.apk",
+  "size": 19030220,
+  "sha256": "4c63f8a9cfe6f4d0a5b1e7183f03871de514ad1cf609d6bdd46e705297f4e15f",
+  "publishedAt": "2026-12-12T12:53:07Z",
   "notes": [
-    "顶栏收拾干净：三杠菜单、页头正中那个平台名、以及它下面那张「幻湖 / 网易云 / 本地」的卡全部删掉",
-    "原来在右下角的音源切换搬到左上角、还是那颗圆钮，点开照旧是登录窗口",
-    "搜索与设置对调位置：搜索在左上角音源切换后面，设置在页头右端"
+    "冷启动那一下不再是空黑：脚本还没起来的时候，屏幕上直接是图标和「幻 湖」，随后接上开屏动画",
+    "横屏时在线页的二级页签往上提了一点，离页头近些；竖屏和桌面宽窗不动"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.13/Huanhu-0.3.13-vc616.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.13/Huanhu-0.3.13-vc616.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.13-vc616.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.14/Huanhu-0.3.14-vc617.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.14/Huanhu-0.3.14-vc617.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.14-vc617.apk"
   ]
 }
