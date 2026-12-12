@@ -1,16 +1,16 @@
 {
-  "version": "0.3.15",
-  "versionCode": 618,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.15-vc618.apk",
-  "size": 19030040,
-  "sha256": "651acb93c35cc17e044f9996e3555e90786acffe6793242e2f9d3cfeddbe463c",
-  "publishedAt": "2026-12-12T13:10:24Z",
+  "version": "0.3.16",
+  "versionCode": 619,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.16-vc619.apk",
+  "size": 19030020,
+  "sha256": "39a2fdf70d812fc50e5515cce52dedc3af701e7364ef8d173c952a70394af4c0",
+  "publishedAt": "2026-12-12T13:43:25Z",
   "notes": [
-    "横屏时在线页那排二级页签再往上提，落到页头图标那一带（状态栏下面一点）；竖屏与桌面不动"
+    "修好横屏时二级页签被提到页头之后点不动的问题：页头那层透明块不再吞点击，页签、云按钮、搜索、齿轮都能正常点"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.15/Huanhu-0.3.15-vc618.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.15/Huanhu-0.3.15-vc618.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.15-vc618.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.16/Huanhu-0.3.16-vc619.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.16/Huanhu-0.3.16-vc619.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.16-vc619.apk"
   ]
 }
