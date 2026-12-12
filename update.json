@@ -1,20 +1,19 @@
 {
-  "version": "0.3.5",
-  "versionCode": 608,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.5-vc608.apk",
-  "size": 18979512,
-  "sha256": "028ebc25a7c43d78d97f97c2585243112ec1266b63d9620ffdb0d2ddc2a282b1",
-  "publishedAt": "2026-12-12T06:46:57Z",
+  "version": "0.3.6",
+  "versionCode": 609,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.6-vc609.apk",
+  "size": 18977056,
+  "sha256": "2a92995c2cf31d27d162f88867b272762b82f7b2e68abfa86a29eddafbf3fd5b",
+  "publishedAt": "2026-12-12T07:17:24Z",
   "notes": [
-    "启动时那块「深色底 + 正中一个图标方块」的系统启动屏删了，点图标直接进自家的水流",
-    "开屏重新按「水流从四面八方汇聚 → 收成图标 → 幻湖两个字逐渐显露」走，冷启动不再有两套动画打架",
-    "开屏文字加亮加粗，标题纯白、说明和版本号提高不透明度，并且底上垫了一层压不掉的不透明深湖色，浅色主题下也不会糊成一片",
-    "进入软件后的卡顿：关掉了网页被拖到边缘的回弹（页面一抽一抽就是它），焦点回调里重复套布局加了防抖",
-    "冷启动的 HTML 遮罩从 13KB 收到 2.7KB，只剩一层深色底，首帧更快"
+    "开屏动画整套删了重做：不再有水流、锥形水光、水丝；现在是一条细光环从 12 点方向画满一圈，环里落出图标，幻湖两个字再浮上来",
+    "进入软件默认就是网格（资料库），不再默认落到那面墙；老版本留下的墙会被这一次升级搬到网格，之后在设置里随便改",
+    "资料库空态顶部那行「JOKE · LIBRARY」改成「幻湖 · 资料库」",
+    "点「开始体验」还是水波从中间荡开、一镜到底进软件，但换成两道更薄的水环，跟着洞一起长"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.5/Huanhu-0.3.5-vc608.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.5/Huanhu-0.3.5-vc608.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.5-vc608.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.6/Huanhu-0.3.6-vc609.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.6/Huanhu-0.3.6-vc609.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.6-vc609.apk"
   ]
 }
