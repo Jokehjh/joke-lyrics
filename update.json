@@ -1,17 +1,18 @@
 {
-  "version": "0.2.24",
-  "versionCode": 597,
-  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.24-vc597.apk",
-  "size": 17646476,
-  "sha256": "2a2b40e48a0e8a81630c63f0bb700a1e93dfb4e8d35fb11d50c19ff4c80a537b",
-  "publishedAt": "2026-12-12T00:58:47.705Z",
+  "version": "0.2.25",
+  "versionCode": 598,
+  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.25-vc598.apk",
+  "size": 17645068,
+  "sha256": "955429800b2f63c2fc9d3323420fef33bce48190ac878189fed2a372e20d4b9b",
+  "publishedAt": "2026-12-12T01:38:22.528Z",
   "notes": [
-    "设置页按主人标注再做一次瘦身：连接与集成去掉「服务」整组（连接 Navidrome、同步服务），侧栏去掉「AI 服务」与「存储与备份」两项",
-    "速记簿整个功能删除（画布、左缘把手、快捷命令、各处「收进速记簿」按钮、首页标签墙），思索教程与帮助页也彻底删除",
-    "QQ 交流群（1138294470）留在「关于」里，复制即可加入"
+    "设置照屿灵重排：左侧窄导航只剩六类",
+    "外观/播放条/主页合成一页，播放页与动画、播放与歌词各合成一页",
+    "卡片无描边、圆角二十，行间不再画细线，行更高更好按",
+    "视图预览图三项并排，不再一左一右"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.24/Joke-0.2.24-vc597.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.24/Joke-0.2.24-vc597.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.25/Joke-0.2.25-vc598.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.25/Joke-0.2.25-vc598.apk"
   ]
 }
