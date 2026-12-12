@@ -1,18 +1,19 @@
 {
-  "version": "0.2.25",
-  "versionCode": 598,
-  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.25-vc598.apk",
-  "size": 17645068,
-  "sha256": "955429800b2f63c2fc9d3323420fef33bce48190ac878189fed2a372e20d4b9b",
-  "publishedAt": "2026-12-12T01:38:22.528Z",
+  "version": "0.2.26",
+  "versionCode": 599,
+  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.26-vc599.apk",
+  "size": 17644936,
+  "sha256": "5dae484329ba8e473832e79fc38bab95916e1980355e7a0c55405eadd7a78d00",
+  "publishedAt": "2026-12-12T02:03:19.159Z",
   "notes": [
-    "设置照屿灵重排：左侧窄导航只剩六类",
-    "外观/播放条/主页合成一页，播放页与动画、播放与歌词各合成一页",
-    "卡片无描边、圆角二十，行间不再画细线，行更高更好按",
-    "视图预览图三项并排，不再一左一右"
+    "设置：分段控件的胶囊底不再漏到勾选组和图片选项上（灰块消失）",
+    "设置：图片选项排成等宽三列，行间不再压字",
+    "设置：行与行去掉分隔线，开关轨道改回实色强调",
+    "播放条：播放页与首页用同一套宽度，右端圆按钮不再压到胶囊圆角外",
+    "控制台：面板打开时整体上移，关闭按钮不再压住页签栏"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.25/Joke-0.2.25-vc598.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.25/Joke-0.2.25-vc598.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.26/Joke-0.2.26-vc599.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.26/Joke-0.2.26-vc599.apk"
   ]
 }
