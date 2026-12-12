@@ -1,17 +1,18 @@
 {
-  "version": "0.3.17",
-  "versionCode": 620,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.17-vc620.apk",
-  "size": 19030336,
-  "sha256": "9b535faf7b7f7924af42c1eef5d1e2d22c48c4bc46969d191fc33276768eeca9",
-  "publishedAt": "2026-12-12T14:00:37Z",
+  "version": "0.3.18",
+  "versionCode": 621,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.18-vc621.apk",
+  "size": 19030220,
+  "sha256": "741a8622d02304dc9296d083baadaffcc4921b03f37d21303ebde3c844e87091",
+  "publishedAt": "2026-12-12T14:23:19Z",
   "notes": [
-    "横屏时的登录窗口按屏幕缩：宽最多 660，高按可视高度留 24 的边，二维码整块露得出来，不用再滚",
-    "横屏时登录窗口改用左边一列竖着放平台，省掉顶上那一横排的高度；竖屏和桌面完全没动"
+    "横屏登录窗口整块缩到 0.84：排版比例不变，四周留出边，不再贴满屏幕",
+    "去掉横屏时左栏底下那条横向滚动条（那一列改成只上下滚）",
+    "竖屏与桌面完全没动"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.17/Huanhu-0.3.17-vc620.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.17/Huanhu-0.3.17-vc620.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.17-vc620.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.18/Huanhu-0.3.18-vc621.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.18/Huanhu-0.3.18-vc621.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.18-vc621.apk"
   ]
 }
