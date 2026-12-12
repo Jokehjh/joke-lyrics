@@ -1,20 +1,17 @@
 {
-  "version": "0.2.23",
-  "versionCode": 596,
-  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.23-vc596.apk",
-  "size": 17756106,
-  "sha256": "60fa5523f9dc7b2c0a74d38b00bcc556227211dd8f3a505c5a8f8866891c91c5",
-  "publishedAt": "2026-12-11T14:40:00.000Z",
+  "version": "0.2.24",
+  "versionCode": 597,
+  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.24-vc597.apk",
+  "size": 17646476,
+  "sha256": "2a2b40e48a0e8a81630c63f0bb700a1e93dfb4e8d35fb11d50c19ff4c80a537b",
+  "publishedAt": "2026-12-12T00:58:47.705Z",
   "notes": [
-    "设置瘦身：按清单删掉速记簿悬浮标签、性能检测、静态模式、主页动态背景、帧率限制",
-    "删掉自动 AI 分词、启动自动播放、标题栏控制按钮、手机适配、原生播放舞台、分析模型",
-    "删掉思索教程提示、快捷命令、自定义快捷键、海报墙滑动开关",
-    "删掉 ColorOS 锁屏歌词、网易云上报播放记录、媒体缓存、缓存详情、备份与导入",
-    "删掉开发者页的运行日志与控制台面板；帮助页整体移除",
-    "QQ 交流群搬到「关于」里，可直接复制群号"
+    "设置页按主人标注再做一次瘦身：连接与集成去掉「服务」整组（连接 Navidrome、同步服务），侧栏去掉「AI 服务」与「存储与备份」两项",
+    "速记簿整个功能删除（画布、左缘把手、快捷命令、各处「收进速记簿」按钮、首页标签墙），思索教程与帮助页也彻底删除",
+    "QQ 交流群（1138294470）留在「关于」里，复制即可加入"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.23/Joke-0.2.23-vc596.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.23/Joke-0.2.23-vc596.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.24/Joke-0.2.24-vc597.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.24/Joke-0.2.24-vc597.apk"
   ]
 }
