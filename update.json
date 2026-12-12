@@ -1,19 +1,18 @@
 {
-  "version": "0.3.10",
-  "versionCode": 613,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.10-vc613.apk",
-  "size": 18981356,
-  "sha256": "46a7110ba7dd19c6f03388a7dcf7637cab88bd8186ce67a8f51ca205c4f184ce",
-  "publishedAt": "2026-12-12T11:03:44Z",
+  "version": "0.3.11",
+  "versionCode": 614,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.11-vc614.apk",
+  "size": 18981524,
+  "sha256": "13b14919fae4c652290a6ce790dbdb8f0004f8333ac366be867d863bd77f8051",
+  "publishedAt": "2026-12-12T11:19:42Z",
   "notes": [
-    "软件内检查更新改成三条通道同时拉、取版本号最高的一份。之前是一条条试、取「第一个比当前高的」，主站连不上就会退到缓存很旧的通道，于是永远显示「已是最新」",
-    "开屏进软件不再抽搐：揭幕从整屏挖洞逐帧重绘改成纯合成的水环扩散 + 整层溶解",
-    "启动后不再反复重设系统栏：原来 500ms、1500ms 各排一组共四次，现在只保留 600ms 一次并加 1.5 秒防抖",
-    "开屏四边浅色描边：去掉窗口 LAYOUT_NO_LIMITS、窗口底色刷成湖底深色、关掉系统栏浅色保护色、关掉系统那张带圆角的启动预览卡片"
+    "窗口按真全屏来做：主题加 windowFullscreen、原生加 FLAG_FULLSCREEN 与四个 layout/hide 位、挖孔区按 ALWAYS 铺满，并把应用声明成不可自由窗口（resizeableActivity=false）",
+    "点图标进软件不再先黑一两秒：撤掉上一版关掉的系统启动窗口，冷启动立刻有深色底",
+    "软件内检查更新改为三通道并行取最高版；开屏进软件抽搐已修；启动不再反复重设系统栏"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.10/Huanhu-0.3.10-vc613.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.10/Huanhu-0.3.10-vc613.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.10-vc613.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.11/Huanhu-0.3.11-vc614.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.11/Huanhu-0.3.11-vc614.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.11-vc614.apk"
   ]
 }
