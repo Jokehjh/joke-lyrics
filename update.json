@@ -1,17 +1,19 @@
 {
-  "version": "0.3.1",
-  "versionCode": 604,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.1-vc604.apk",
-  "size": 18980236,
-  "sha256": "54bf149a1c2e34093c47013931b4e5f53b7018cdd391c6103b7616ba160b5116",
-  "publishedAt": "2026-12-12T04:19:01Z",
+  "version": "0.3.2",
+  "versionCode": 605,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.2-vc605.apk",
+  "size": 18981232,
+  "sha256": "4b9d01c87bf10d2e1f6dc089af68efc5b35ee9efb7d547270767a6c20dd3b515",
+  "publishedAt": "2026-12-12T05:14:51Z",
   "notes": [
-    "改名：仓库与官网统一为幻湖（Huanhu），应用内所有源码与发布链接同步指向新地址",
-    "更新：检查更新的两个来源换成新站点与新仓库，旧的 Joke 地址不再使用",
-    "开屏与图标：沿用深湖开屏与新图标"
+    "开屏重做：八道透明水流从四面八方汇聚成图标，背景是模糊流动的湖水，名字和按钮随后浮现",
+    "可读性：说明文字与按钮文字加深，浅色底、深色底都能看清",
+    "进入方式：必须点「开始体验」，两圈水波从中间向外扩散后才进入",
+    "更新：清单多加一条 CDN 备份地址，站点偶尔抽风也能检查到新版本"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.1/Huanhu-0.3.1-vc604.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.1/Huanhu-0.3.1-vc604.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.2/Huanhu-0.3.2-vc605.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.2/Huanhu-0.3.2-vc605.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.2-vc605.apk"
   ]
 }
