@@ -1,20 +1,20 @@
 {
-  "version": "0.3.3",
-  "versionCode": 606,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.3-vc606.apk",
-  "size": 18979900,
-  "sha256": "bbf8628785ac9c2885047141636313c58e0854c98d00e0d3dad5a25466d28ab7",
-  "publishedAt": "2026-12-12T05:51:48Z",
+  "version": "0.3.4",
+  "versionCode": 607,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.4-vc607.apk",
+  "size": 18981652,
+  "sha256": "32562e46752032b7a44a4e22ad2ee3fbf52feafff98f09da134fe8e22b04aec9",
+  "publishedAt": "2026-12-12T06:27:04Z",
   "notes": [
-    "开屏不再问「资料库用哪种界面」和「点击播放后进入哪个视图」：这两项只在设置里改，界面设置里有资料库界面，播放页里有播放后进入的视图",
-    "开屏动画重做：三整块锥形水光叠着转、从四面收进图标，中心一团亮水，收到位图标才出现",
-    "动作更连贯：水流、图标、标题、说明、按钮的关键帧都加了中间站，时长拉长，收拢不再一跳到位",
-    "帧率：去掉大半径模糊和逐帧重绘的底纹动画，全部改走位移与透明度，低端机也跟得上屏幕刷新率",
-    "点按进场的两圈水波改成有厚度的水晕，边缘自己化开，不再是一条细线"
+    "一镜到底：点「开始体验」后水面从屏幕正中荡开，一路涨到四角把开屏揭开，露出的是软件本体，不再是闪一下切页",
+    "点图标不再先卡出模糊壁纸和转圈：系统启动屏换成深湖底色，直接接自家的水流开屏",
+    "冷启动与欢迎页接上了：外面那层水流收进图标后，图标和名字不重播，直接等按钮",
+    "更新下载提速：多个源同时测速，再拆成 6 路从最快的源分段续传，十几 MB 的包不用再等十分钟",
+    "应用名全量核对为「幻湖」；安装器列表里若还显示旧名，是系统缓存，装完刷新即可"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.3/Huanhu-0.3.3-vc606.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.3/Huanhu-0.3.3-vc606.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.3-vc606.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.4/Huanhu-0.3.4-vc607.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.4/Huanhu-0.3.4-vc607.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.4-vc607.apk"
   ]
 }
