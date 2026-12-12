@@ -1,16 +1,17 @@
 {
-  "version": "0.3.16",
-  "versionCode": 619,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.16-vc619.apk",
-  "size": 19030020,
-  "sha256": "39a2fdf70d812fc50e5515cce52dedc3af701e7364ef8d173c952a70394af4c0",
-  "publishedAt": "2026-12-12T13:43:25Z",
+  "version": "0.3.17",
+  "versionCode": 620,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.17-vc620.apk",
+  "size": 19030336,
+  "sha256": "9b535faf7b7f7924af42c1eef5d1e2d22c48c4bc46969d191fc33276768eeca9",
+  "publishedAt": "2026-12-12T14:00:37Z",
   "notes": [
-    "修好横屏时二级页签被提到页头之后点不动的问题：页头那层透明块不再吞点击，页签、云按钮、搜索、齿轮都能正常点"
+    "横屏时的登录窗口按屏幕缩：宽最多 660，高按可视高度留 24 的边，二维码整块露得出来，不用再滚",
+    "横屏时登录窗口改用左边一列竖着放平台，省掉顶上那一横排的高度；竖屏和桌面完全没动"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.16/Huanhu-0.3.16-vc619.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.16/Huanhu-0.3.16-vc619.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.16-vc619.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.17/Huanhu-0.3.17-vc620.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.17/Huanhu-0.3.17-vc620.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.17-vc620.apk"
   ]
 }
