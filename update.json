@@ -1,18 +1,16 @@
 {
-  "version": "0.2.28",
-  "versionCode": 601,
-  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.28-vc601.apk",
-  "size": 17642304,
-  "sha256": "6fb307c3d76833ec0f2c61b5b3302758434145d2793fbd48e12a59079651c735",
-  "publishedAt": "2026-12-12T03:09:15.004Z",
+  "version": "0.2.29",
+  "versionCode": 602,
+  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.29-vc602.apk",
+  "size": 17641704,
+  "sha256": "6aa9e66cb524445382c6a00a3a2d3fb055611c10411a183b53d09fc6eb9d8157",
+  "publishedAt": "2026-12-12T03:26:57.168Z",
   "notes": [
-    "主题乐园：删掉配色/信息/内容/AI 四个页签与另外三页，只留配色一列",
-    "主题乐园：编辑对象只剩自定义主题，头部去掉了 AI 主题切换，保存按钮固定为「保存并应用」",
-    "主题乐园预览：默认显示正在播放的歌曲，底部的歌曲卡跟随实时歌曲，没在播时不显示",
-    "主题乐园：名称与描述并到配色面板底部，保存仍能命名"
+    "启动：删掉 index.html 里那颗大 J 与暖光动画，启动只剩一层与背景同色的纯色，不再每次冷启动看一遍字母",
+    "主题乐园：预览底部去掉示例「播放」按钮，只留歌曲卡、进度条和时间，不再被右边缘裁掉"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.28/Joke-0.2.28-vc601.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.28/Joke-0.2.28-vc601.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.29/Joke-0.2.29-vc602.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.29/Joke-0.2.29-vc602.apk"
   ]
 }
