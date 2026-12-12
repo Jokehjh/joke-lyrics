@@ -1,19 +1,18 @@
 {
-  "version": "0.2.27",
-  "versionCode": 600,
-  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.27-vc600.apk",
-  "size": 17643852,
-  "sha256": "ee9ca24c4f2f74450aecbd37bb43c9bd934d36a5076c1693a7e033e0581a3449",
-  "publishedAt": "2026-12-12T02:38:39.169Z",
+  "version": "0.2.28",
+  "versionCode": 601,
+  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.28-vc601.apk",
+  "size": 17642304,
+  "sha256": "6fb307c3d76833ec0f2c61b5b3302758434145d2793fbd48e12a59079651c735",
+  "publishedAt": "2026-12-12T03:09:15.004Z",
   "notes": [
-    "主题乐园：头部不再互相压住，窄屏自动换行；预览顶部的名称、开关、暂停按行排开",
-    "主题乐园与歌词预览：只留「实时」一颗开关，去掉「内置」",
-    "播放页：去掉「在首页显示」「在浏览器源中启用」「显示信息卡片关闭按钮」三行",
-    "模组：去掉「模组性能优化」及其档位",
-    "播放页：分组「降低动态效果」更名为「动态效果」"
+    "主题乐园：删掉配色/信息/内容/AI 四个页签与另外三页，只留配色一列",
+    "主题乐园：编辑对象只剩自定义主题，头部去掉了 AI 主题切换，保存按钮固定为「保存并应用」",
+    "主题乐园预览：默认显示正在播放的歌曲，底部的歌曲卡跟随实时歌曲，没在播时不显示",
+    "主题乐园：名称与描述并到配色面板底部，保存仍能命名"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.27/Joke-0.2.27-vc600.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.27/Joke-0.2.27-vc600.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.28/Joke-0.2.28-vc601.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.28/Joke-0.2.28-vc601.apk"
   ]
 }
