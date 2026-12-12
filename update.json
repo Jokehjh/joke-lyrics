@@ -1,19 +1,20 @@
 {
-  "version": "0.3.2",
-  "versionCode": 605,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.2-vc605.apk",
-  "size": 18981232,
-  "sha256": "4b9d01c87bf10d2e1f6dc089af68efc5b35ee9efb7d547270767a6c20dd3b515",
-  "publishedAt": "2026-12-12T05:14:51Z",
+  "version": "0.3.3",
+  "versionCode": 606,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.3-vc606.apk",
+  "size": 18979900,
+  "sha256": "bbf8628785ac9c2885047141636313c58e0854c98d00e0d3dad5a25466d28ab7",
+  "publishedAt": "2026-12-12T05:51:48Z",
   "notes": [
-    "开屏重做：八道透明水流从四面八方汇聚成图标，背景是模糊流动的湖水，名字和按钮随后浮现",
-    "可读性：说明文字与按钮文字加深，浅色底、深色底都能看清",
-    "进入方式：必须点「开始体验」，两圈水波从中间向外扩散后才进入",
-    "更新：清单多加一条 CDN 备份地址，站点偶尔抽风也能检查到新版本"
+    "开屏不再问「资料库用哪种界面」和「点击播放后进入哪个视图」：这两项只在设置里改，界面设置里有资料库界面，播放页里有播放后进入的视图",
+    "开屏动画重做：三整块锥形水光叠着转、从四面收进图标，中心一团亮水，收到位图标才出现",
+    "动作更连贯：水流、图标、标题、说明、按钮的关键帧都加了中间站，时长拉长，收拢不再一跳到位",
+    "帧率：去掉大半径模糊和逐帧重绘的底纹动画，全部改走位移与透明度，低端机也跟得上屏幕刷新率",
+    "点按进场的两圈水波改成有厚度的水晕，边缘自己化开，不再是一条细线"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.2/Huanhu-0.3.2-vc605.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.2/Huanhu-0.3.2-vc605.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.2-vc605.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.3/Huanhu-0.3.3-vc606.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.3/Huanhu-0.3.3-vc606.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.3-vc606.apk"
   ]
 }
