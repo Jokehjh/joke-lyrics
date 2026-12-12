@@ -1,18 +1,18 @@
 {
-  "version": "0.3.11",
-  "versionCode": 614,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.11-vc614.apk",
-  "size": 18981524,
-  "sha256": "13b14919fae4c652290a6ce790dbdb8f0004f8333ac366be867d863bd77f8051",
-  "publishedAt": "2026-12-12T11:19:42Z",
+  "version": "0.3.12",
+  "versionCode": 615,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.12-vc615.apk",
+  "size": 19010356,
+  "sha256": "c5bfae9db270c916633c7c6d7af7be8ab9c9bba3cca7e5e91882f5cdf4c880cf",
+  "publishedAt": "2026-12-12T11:39:08Z",
   "notes": [
-    "窗口按真全屏来做：主题加 windowFullscreen、原生加 FLAG_FULLSCREEN 与四个 layout/hide 位、挖孔区按 ALWAYS 铺满，并把应用声明成不可自由窗口（resizeableActivity=false）",
-    "点图标进软件不再先黑一两秒：撤掉上一版关掉的系统启动窗口，冷启动立刻有深色底",
-    "软件内检查更新改为三通道并行取最高版；开屏进软件抽搐已修；启动不再反复重设系统栏"
+    "开屏整套重做：图标从左侧荡进来、过冲几次后落定压一下；文案一行一行展开；点「开始体验」时三道带碎粒的水环从中间推开，整层化掉",
+    "开屏这一层比屏幕大 8px，四边那 1–3px 的缝由它自己盖住",
+    "动画只用 transform / opacity，合成层直接跑，进软件不再抽搐"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.11/Huanhu-0.3.11-vc614.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.11/Huanhu-0.3.11-vc614.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.11-vc614.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.12/Huanhu-0.3.12-vc615.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.12/Huanhu-0.3.12-vc615.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.12-vc615.apk"
   ]
 }
