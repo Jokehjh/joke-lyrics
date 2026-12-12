@@ -1,19 +1,18 @@
 {
-  "version": "0.3.6",
-  "versionCode": 609,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.6-vc609.apk",
-  "size": 18977056,
-  "sha256": "2a92995c2cf31d27d162f88867b272762b82f7b2e68abfa86a29eddafbf3fd5b",
-  "publishedAt": "2026-12-12T07:17:24Z",
+  "version": "0.3.7",
+  "versionCode": 610,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.7-vc610.apk",
+  "size": 18981408,
+  "sha256": "8f9eb69d6a67b5c25d64368ee24297602b3be042c81f3b497fb0aaf92851841b",
+  "publishedAt": "2026-12-12T08:11:43Z",
   "notes": [
-    "开屏动画整套删了重做：不再有水流、锥形水光、水丝；现在是一条细光环从 12 点方向画满一圈，环里落出图标，幻湖两个字再浮上来",
-    "进入软件默认就是网格（资料库），不再默认落到那面墙；老版本留下的墙会被这一次升级搬到网格，之后在设置里随便改",
-    "资料库空态顶部那行「JOKE · LIBRARY」改成「幻湖 · 资料库」",
-    "点「开始体验」还是水波从中间荡开、一镜到底进软件，但换成两道更薄的水环，跟着洞一起长"
+    "开屏下面加了两句介绍：逐字亮起的歌词，唱到哪儿亮到哪儿；网易云、酷狗、QQ 音乐、本地库一处全搜到",
+    "「开始体验」按钮下面那行版本号删掉，底部只留按钮",
+    "开屏期间把整页底色一起压深，屏幕四边不再透出一圈浅色白边"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.6/Huanhu-0.3.6-vc609.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.6/Huanhu-0.3.6-vc609.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.6-vc609.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.7/Huanhu-0.3.7-vc610.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.7/Huanhu-0.3.7-vc610.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.7-vc610.apk"
   ]
 }
