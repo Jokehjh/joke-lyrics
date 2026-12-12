@@ -1,18 +1,18 @@
 {
-  "version": "0.3.12",
-  "versionCode": 615,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.12-vc615.apk",
-  "size": 19010356,
-  "sha256": "c5bfae9db270c916633c7c6d7af7be8ab9c9bba3cca7e5e91882f5cdf4c880cf",
-  "publishedAt": "2026-12-12T11:39:08Z",
+  "version": "0.3.13",
+  "versionCode": 616,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.13-vc616.apk",
+  "size": 19009748,
+  "sha256": "f61d78f305f6100700eed4daaf685aa922c50fe06f88b3ee65b292816bfd077b",
+  "publishedAt": "2026-12-12T12:31:23Z",
   "notes": [
-    "开屏整套重做：图标从左侧荡进来、过冲几次后落定压一下；文案一行一行展开；点「开始体验」时三道带碎粒的水环从中间推开，整层化掉",
-    "开屏这一层比屏幕大 8px，四边那 1–3px 的缝由它自己盖住",
-    "动画只用 transform / opacity，合成层直接跑，进软件不再抽搐"
+    "顶栏收拾干净：三杠菜单、页头正中那个平台名、以及它下面那张「幻湖 / 网易云 / 本地」的卡全部删掉",
+    "原来在右下角的音源切换搬到左上角、还是那颗圆钮，点开照旧是登录窗口",
+    "搜索与设置对调位置：搜索在左上角音源切换后面，设置在页头右端"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.12/Huanhu-0.3.12-vc615.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.12/Huanhu-0.3.12-vc615.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.12-vc615.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.13/Huanhu-0.3.13-vc616.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.13/Huanhu-0.3.13-vc616.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.13-vc616.apk"
   ]
 }
