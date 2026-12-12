@@ -1,16 +1,17 @@
 {
-  "version": "0.2.29",
-  "versionCode": 602,
-  "apk": "https://jokehjh.github.io/joke-lyrics/assets/Joke-0.2.29-vc602.apk",
-  "size": 17641704,
-  "sha256": "6aa9e66cb524445382c6a00a3a2d3fb055611c10411a183b53d09fc6eb9d8157",
-  "publishedAt": "2026-12-12T03:26:57.168Z",
+  "version": "0.3.1",
+  "versionCode": 604,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.1-vc604.apk",
+  "size": 18980236,
+  "sha256": "54bf149a1c2e34093c47013931b4e5f53b7018cdd391c6103b7616ba160b5116",
+  "publishedAt": "2026-12-12T04:19:01Z",
   "notes": [
-    "启动：删掉 index.html 里那颗大 J 与暖光动画，启动只剩一层与背景同色的纯色，不再每次冷启动看一遍字母",
-    "主题乐园：预览底部去掉示例「播放」按钮，只留歌曲卡、进度条和时间，不再被右边缘裁掉"
+    "改名：仓库与官网统一为幻湖（Huanhu），应用内所有源码与发布链接同步指向新地址",
+    "更新：检查更新的两个来源换成新站点与新仓库，旧的 Joke 地址不再使用",
+    "开屏与图标：沿用深湖开屏与新图标"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.29/Joke-0.2.29-vc602.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Joke-Android/releases/download/v0.2.29/Joke-0.2.29-vc602.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.1/Huanhu-0.3.1-vc604.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.1/Huanhu-0.3.1-vc604.apk"
   ]
 }
