@@ -1,17 +1,16 @@
 {
-  "version": "0.3.14",
-  "versionCode": 617,
-  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.14-vc617.apk",
-  "size": 19030220,
-  "sha256": "4c63f8a9cfe6f4d0a5b1e7183f03871de514ad1cf609d6bdd46e705297f4e15f",
-  "publishedAt": "2026-12-12T12:53:07Z",
+  "version": "0.3.15",
+  "versionCode": 618,
+  "apk": "https://jokehjh.github.io/huanhu-site/assets/Huanhu-0.3.15-vc618.apk",
+  "size": 19030040,
+  "sha256": "651acb93c35cc17e044f9996e3555e90786acffe6793242e2f9d3cfeddbe463c",
+  "publishedAt": "2026-12-12T13:10:24Z",
   "notes": [
-    "冷启动那一下不再是空黑：脚本还没起来的时候，屏幕上直接是图标和「幻 湖」，随后接上开屏动画",
-    "横屏时在线页的二级页签往上提了一点，离页头近些；竖屏和桌面宽窗不动"
+    "横屏时在线页那排二级页签再往上提，落到页头图标那一带（状态栏下面一点）；竖屏与桌面不动"
   ],
   "mirrors": [
-    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.14/Huanhu-0.3.14-vc617.apk",
-    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.14/Huanhu-0.3.14-vc617.apk",
-    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.14-vc617.apk"
+    "https://ghfast.top/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.15/Huanhu-0.3.15-vc618.apk",
+    "https://gh-proxy.com/https://github.com/Jokehjh/Huanhu-Android/releases/download/v0.3.15/Huanhu-0.3.15-vc618.apk",
+    "https://cdn.jsdelivr.net/gh/Jokehjh/huanhu-site@main/assets/Huanhu-0.3.15-vc618.apk"
   ]
 }
